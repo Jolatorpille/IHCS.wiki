@@ -100,5 +100,5 @@ Une classe outil
 ## RandomScore(int)
 Retourne un score aléatoire proportionnel au niveau passé en paramètre.
 
-##Compare(Equipe , Equipe)
+## Compare(Equipe , Equipe)
 Compare deux équipes
