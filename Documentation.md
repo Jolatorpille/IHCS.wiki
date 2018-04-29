@@ -32,10 +32,10 @@ score en fonction du résultat du match. L'équipe gagnante gagne trois point, e
 est attribué à chaque équipe et en cas de défaite zéro point sont donnés à l'équipe.
 ## Reinitialiser()
 Efface le contenu du championnat, C'est à dire la liste d'équipe y participant ainsi que leurs matchs
-##AfficherEquipes()
+## AfficherEquipes()
 Montre toute les équipes participants au championnat.
-##AfficherMatchesJoues()
+## AfficherMatchesJoues()
 Comme sont nom l'indique, cette fonction va afficher les matchs joués ainsi que le résultat de la rencontre.
-##AfficherClassement()
+## AfficherClassement()
 Une fois le championnat terminé. l'utilisateur peut appeler cette fonction afin de voir le résultat du championnat.
 # Tools
