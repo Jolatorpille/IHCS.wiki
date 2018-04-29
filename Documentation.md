@@ -18,7 +18,7 @@ Créez une équipe en lui donnant un nom et un identifiant.
 Permet à une équipe de recruter un joueur.
 
 ## afficher()
-Cette méthode permet d'afficher automatiquement tout les joueurs ayant été engager par l'équipe.
+Cette méthode permet d'afficher automatiquement tout les joueurs ayant été engagé par l'équipe.
 
 ## getNiveauEquipe()
 Getter sur l'attribut niveauEquipe.
