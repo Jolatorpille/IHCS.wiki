@@ -27,7 +27,7 @@ Getter sur l'attribut niveauEquipe.
 Getter sur l'attribut PointEquipe.
 
 ## setPointEquipe(int)
-Setter sur l'attribut PoinEquipe. (à éviter. C'est de la triche :( !!!)
+Setter sur l'attribut PointEquipe. (à éviter. C'est de la triche :( !!!)
 
 # Match
 Créez des matchs donnant le lieu de la confrontation ainsi que les deux équipes qui s'affronteront.
