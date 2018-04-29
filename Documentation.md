@@ -53,7 +53,7 @@ Setter su l'attribut scoreInvite.
 Setter su l'attribut termine.
 
 # Championnat
-Créez un championnat en lui donnant un nom. Les lieux des rencontre sont déjà défini:
+Créez un championnat en lui donnant un nom. Les lieux des rencontres sont déjà défini:
 1. CDF
 2. Neuch
 3. Morteau
