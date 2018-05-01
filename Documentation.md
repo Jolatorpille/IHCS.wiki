@@ -53,6 +53,7 @@ Setter su l'attribut scoreInvite.
 Setter su l'attribut termine.
 
 # Championnat
+### Méthode 1
 Créez un championnat en lui donnant un nom. Les lieux des rencontres sont déjà défini:
 1. CDF
 2. Neuch
@@ -64,6 +65,9 @@ Créez un championnat en lui donnant un nom. Les lieux des rencontres sont déj�
 8. Brevine
 9. Sonbeval
 10. Cul-des-pres
+
+### Méthode 2 
+Créez un championnat en lui donnant un nom, un tableau de lieu ainsi que le nombre de lieu.
 
 ## ajouterEquipe(Equipe &e)
 Cette fonction prend une équipe et l'ajoute au championnat. Aucune équipe ayant un nombre de joueur
@@ -97,8 +101,11 @@ Une fois le championnat terminé. l'utilisateur peut appeler cette fonction afin
 # Tools
 Une classe outil
 
-## RandomScore(int)
+## randomScore(int)
 Retourne un score aléatoire proportionnel au niveau passé en paramètre.
 
-## Compare(Equipe , Equipe)
+## compare(Equipe , Equipe)
 Compare deux équipes
+
+## afficherSeparation()
+Affiche une vingtaine de '=' 
