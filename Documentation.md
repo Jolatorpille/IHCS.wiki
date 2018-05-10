@@ -20,7 +20,7 @@ Permet à une équipe de recruter un joueur.
 ## afficher()
 Cette méthode permet d'afficher automatiquement tout les joueurs ayant été engagé par l'équipe.
 
-##afficherPalmares()
+## afficherPalmares()
 En appelant cette méthode, il y aura affiché sur l'écran la liste des championnats remportés par l'équipe.
 
 ## getNiveauEquipe()
