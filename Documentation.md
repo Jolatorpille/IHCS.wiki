@@ -20,6 +20,9 @@ Permet à une équipe de recruter un joueur.
 ## afficher()
 Cette méthode permet d'afficher automatiquement tout les joueurs ayant été engagé par l'équipe.
 
+##afficherPalmares()
+En appelant cette méthode, il y aura affiché sur l'écran la liste des championnats remportés par l'équipe.
+
 ## getNiveauEquipe()
 Getter sur l'attribut niveauEquipe.
 
@@ -97,6 +100,10 @@ Comme sont nom l'indique, cette fonction va afficher les matchs joués ainsi que
 
 ## afficherClassement()
 Une fois le championnat terminé. l'utilisateur peut appeler cette fonction afin de voir le résultat du championnat.
+
+## finChampionnat()
+Cette méthode doit être appelée une fois que tout les matchs ont été joué. Elle ajoute le nom du championnat au
+palmarès de l'équipe victorieuse et remet tout les scores relatifs au championnat à zéro.
 
 # Tools
 Une classe outil
