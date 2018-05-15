@@ -5,11 +5,6 @@ s'appel Aboubakar et un niveau de 86.
 ## afficher()
 Cette méthode permet d'afficher un joueur précédemment créé.
 
-## getNom()
-Getter sur l'attribut nom du joueur. 
-
-## getNiveauJoueur()
-Getter sur l'attribut niveau du joueur.
 
 # Equipe
 Créez une équipe en lui donnant un nom et un identifiant.
@@ -23,37 +18,11 @@ Cette méthode permet d'afficher automatiquement tout les joueurs ayant été en
 ## afficherPalmares()
 En appelant cette méthode, il y aura affiché sur l'écran la liste des championnats remportés par l'équipe.
 
-## getNiveauEquipe()
-Getter sur l'attribut niveauEquipe.
-
-## getPointEquipe()
-Getter sur l'attribut PointEquipe.
-
-## setPointEquipe(int)
-Setter sur l'attribut PointEquipe. (à éviter. C'est de la triche :( !!!)
-
 # Match
-Créez des matchs donnant le lieu de la confrontation ainsi que les deux équipes qui s'affronteront.
+Créez des matchs en donnant le lieu de la confrontation ainsi que les deux équipes qui s'affronteront.
 L'utilisateur n'a en principe pas besoin de le faire car la classe championnat s'occupe
-de faire le lien entre les équipe participantes et leur matchs respectifs. 
-
-## getScoreHote()
-Getter su l'attribut scoreHote.
-
-## getScoreInvite()
-Getter su l'attribut scoreInvite.
-
-## getFinMatch()
-Getter su l'attribut termine.
-
-## setScoreHote(int)
-Setter su l'attribut scoreHote.
-
-## setScoreInvite(int)
-Setter su l'attribut scoreInvite.
-
-## setFinMatch()
-Setter su l'attribut termine.
+de faire le lien entre les équipe participantes et leur matchs respectifs. La classe championnat possède une 
+méthode qui crée tous les matchs nécessaires en fonction des équipes inscrite au championnat.
 
 # Championnat
 ### Méthode 1
